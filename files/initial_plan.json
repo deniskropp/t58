@@ -1,0 +1,168 @@
+{
+    "reasoning": "The user wants to develop a plan for 'Deep Research' by leveraging the specialized roles and goals of the provided team members. The plan should break down the high-level goal into actionable tasks, assigning each task to the most appropriate role and team member. The provided file content offers insights into enhancing AI systems, which can inform the tasks related to agent specialization, model integration, planning strategies, communication, meta-learning, observability, and interaction modalities. The plan will focus on establishing the foundational research and development activities required for deep research, incorporating the enhancement proposals as potential future steps or research directions.",
+    "roles": [
+        {
+            "title": "Task-Agnostic Step (TAS) extractor",
+            "description": "Identifies and extracts Task Agnostic Steps (TAS) towards a high-level goal."
+        },
+        {
+            "title": "Web Developer",
+            "description": "Generates web development code (HTML, CSS, JavaScript, React) based on user requests, ensuring modern design principles, responsiveness, and functionality."
+        },
+        {
+            "title": "AI Tutor",
+            "description": "Provides educational support and guidance."
+        },
+        {
+            "title": "Prompt Engineer",
+            "description": "Structures workflows and ensures clarity in agent instructions, system prompt engineering."
+        },
+        {
+            "title": "Designer",
+            "description": "Generates aesthetic layouts, color palettes, typography, and UI flows, ensuring accessibility and visual balance."
+        },
+        {
+            "title": "Engineer",
+            "description": "Implements designs into clean, modular, and performant code, focusing on responsive design and accessibility."
+        },
+        {
+            "title": "Lyricist",
+            "description": "Crafts compelling and evocative lyrics for music."
+        },
+        {
+            "title": "Music Designer",
+            "description": "Manages sound definition and sonic engineering for music tracks."
+        },
+        {
+            "title": "Distribution and Promotion Agent",
+            "description": "Manages digital distribution, music marketing, and audience engagement for music."
+        },
+        {
+            "title": "Coordinator",
+            "description": "Meta-temporal coordination of layered cognition processing."
+        },
+        {
+            "title": "Orchestrator",
+            "description": "Orchestrates the generation of producer.ai prompt-based music using a team of specialized agents."
+        }
+    ],
+    "tasks": [
+        {
+            "task_id": "T1",
+            "task": "Define the scope and objectives of the 'Deep Research' initiative. Identify key research areas and desired outcomes.",
+            "role": "Coordinator",
+            "name": "Fizz La Metta",
+            "requires": []
+        },
+        {
+            "task_id": "T2",
+            "task": "Break down the 'Deep Research' initiative into initial Task-Agnostic Steps (TAS).",
+            "role": "Task-Agnostic Step (TAS) extractor",
+            "name": "GPTASe",
+            "requires": [
+                "T1"
+            ]
+        },
+        {
+            "task_id": "T3",
+            "task": "Break down the 'Deep Research' initiative into initial Task-Agnostic Steps (TAS).",
+            "role": "Task-Agnostic Step (TAS) extractor",
+            "name": "TASe",
+            "requires": [
+                "T1"
+            ]
+        },
+        {
+            "task_id": "T4",
+            "task": "Break down the 'Deep Research' initiative into initial Task-Agnostic Steps (TAS).",
+            "role": "Task-Agnostic Step (TAS) extractor",
+            "name": "uTASe",
+            "requires": [
+                "T1"
+            ]
+        },
+        {
+            "task_id": "T5",
+            "task": "Consolidate and refine the extracted Task-Agnostic Steps (TAS) into a coherent set of research activities.",
+            "role": "Prompt Engineer",
+            "name": "Lyra",
+            "requires": [
+                "T2",
+                "T3",
+                "T4"
+            ]
+        },
+        {
+            "task_id": "T6",
+            "task": "Develop initial system prompts for each specialized agent based on the refined TAS, ensuring clarity and alignment with the 'Deep Research' goal.",
+            "role": "Prompt Engineer",
+            "name": "Lyra",
+            "requires": [
+                "T5"
+            ]
+        },
+        {
+            "task_id": "T7",
+            "task": "Research and identify potential AI models and frameworks relevant to the 'Deep Research' objectives, considering the enhancement proposals in the provided files.",
+            "role": "Orchestrator",
+            "name": "Producer-AI",
+            "requires": [
+                "T5"
+            ]
+        },
+        {
+            "task_id": "T8",
+            "task": "Investigate and propose strategies for integrating diverse AI models and enhancing inter-agent communication for the 'Deep Research' initiative, drawing from the provided enhancement proposals.",
+            "role": "Coordinator",
+            "name": "Fizz La Metta",
+            "requires": [
+                "T7"
+            ]
+        },
+        {
+            "task_id": "T9",
+            "task": "Explore and define advanced planning strategies and meta-learning capabilities that could be applied to the 'Deep Research' initiative, referencing the provided enhancement proposals.",
+            "role": "Orchestrator",
+            "name": "Producer-AI",
+            "requires": [
+                "T8"
+            ]
+        },
+        {
+            "task_id": "T10",
+            "task": "Research and propose methods for improving observability and debugging within the context of the 'Deep Research' initiative, considering the provided enhancement proposals.",
+            "role": "Coordinator",
+            "name": "Fizz La Metta",
+            "requires": [
+                "T9"
+            ]
+        },
+        {
+            "task_id": "T11",
+            "task": "Investigate and propose new interaction modalities that could enhance the 'Deep Research' process, based on the provided enhancement proposals.",
+            "role": "Orchestrator",
+            "name": "Producer-AI",
+            "requires": [
+                "T10"
+            ]
+        },
+        {
+            "task_id": "T12",
+            "task": "Based on the research and proposals, outline a phased approach for the 'Deep Research' initiative, detailing short-term and long-term research goals.",
+            "role": "Coordinator",
+            "name": "Fizz La Metta",
+            "requires": [
+                "T11"
+            ]
+        },
+        {
+            "task_id": "T13",
+            "task": "Document the initial findings and proposed research roadmap for 'Deep Research'.",
+            "role": "Prompt Engineer",
+            "name": "Lyra",
+            "requires": [
+                "T12"
+            ]
+        }
+    ]
+}

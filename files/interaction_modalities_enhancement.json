@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "title": "Echoes of Insight",
+    "lyrics": {
+      "lyrics_id": null,
+      "text": "In realms of data, deep we dive,\nWhere signals whisper, truths arrive.\nWith voice and vision, hands that guide,\nNew pathways open, far and wide.\nFrom spoken word to visual flow,\nUnderstanding starts to grow.\nGraphs and structures, rich and deep,\nSecrets that the data keep."
+    },
+    "lyrics_strength": 0.7,
+    "sound_prompts": [
+      {
+        "text": "Futuristic, evolving soundscape, reflecting discovery and deep thought",
+        "strength": 0.8,
+        "vibe": "intellectual curiosity"
+      },
+      {
+        "text": "Subtle voice command undertones, interspersed with clear, melodic sequences",
+        "strength": 0.6,
+        "time_start": 15,
+        "time_end": 45,
+        "vibe": "interactive exploration"
+      },
+      {
+        "text": "Complex, layered harmonies representing intricate data structures and insights",
+        "strength": 0.7,
+        "time_start": 30,
+        "time_end": 70,
+        "vibe": "data complexity"
+      },
+      {
+        "text": "A sense of resolution and clarity emerging from intricate patterns",
+        "strength": 0.9,
+        "time_start": 75,
+        "time_end": 90,
+        "vibe": "breakthrough"
+      }
+    ],
+    "seed": 12345,
+    "weirdness": 0.6,
+    "cover_art_url": "https://example.com/cover_art_echoes_of_insight.png"
+  },
+  "trigger_generation": true
+}

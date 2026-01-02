@@ -1,0 +1,301 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Define Research Scope and Objectives",
+    "description": "Clearly articulate the boundaries, goals, desired outcomes, and success criteria for a specific research initiative. This involves identifying key areas of inquiry and establishing a measurable framework for evaluating progress and results.",
+    "category": "Init",
+    "purpose": "Establish the foundational direction and goals for a research project.",
+    "keywords": [
+      "scope",
+      "objectives",
+      "goals",
+      "research definition",
+      "outcomes"
+    ],
+    "applicability_notes": "Essential for any project initiation, ensuring alignment and focus. Applicable across scientific, technical, and business research.",
+    "examples_of_usage": [
+      "Defining the research questions and expected deliverables for a new drug discovery project.",
+      "Outlining the specific functionalities and user experience goals for a new software feature research.",
+      "Setting the parameters and target metrics for a study on consumer behavior."
+    ],
+    "typical_inputs": [
+      "High-level research topic",
+      "Stakeholder requirements",
+      "Existing knowledge gaps"
+    ],
+    "typical_outputs": [
+      "Research charter",
+      "Defined objectives and key results (OKRs)",
+      "Scope document"
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+    "name": "Identify Specialized Agent Roles",
+    "description": "Conceptualize and define distinct, highly specialized roles for agents within a system. This involves analyzing the required functions for a complex task and assigning specific responsibilities to individual agents based on their unique capabilities.",
+    "category": "Init",
+    "purpose": "Determine the specific functions and responsibilities of individual agents in a multi-agent system.",
+    "keywords": [
+      "agent roles",
+      "specialization",
+      "task decomposition",
+      "functional requirements"
+    ],
+    "applicability_notes": "Crucial for designing effective multi-agent systems, AI coordination frameworks, and complex workflow automation. Applicable in AI development, robotics, and distributed systems.",
+    "examples_of_usage": [
+      "Defining agents for data analysis, content generation, and code optimization in an AI research framework.",
+      "Specifying roles for agents responsible for navigation, manipulation, and environmental sensing in a robotics project.",
+      "Assigning responsibilities to agents for user interaction, data processing, and recommendation generation in a personalized service."
+    ],
+    "typical_inputs": [
+      "Overall system goal",
+      "Breakdown of complex tasks",
+      "Required agent capabilities"
+    ],
+    "typical_outputs": [
+      "Defined agent profiles",
+      "List of agent responsibilities",
+      "Agent interaction map"
+    ]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef12",
+    "name": "Research and Select AI Models",
+    "description": "Explore the landscape of available AI models and frameworks. Evaluate their suitability based on the specific requirements of specialized agent roles or research tasks, considering factors like performance, cost, capabilities, and integration complexity.",
+    "category": "Analysis",
+    "purpose": "Choose the most appropriate AI models to fulfill defined agent roles or research objectives.",
+    "keywords": [
+      "AI models",
+      "model selection",
+      "framework evaluation",
+      "feasibility study"
+    ],
+    "applicability_notes": "Fundamental to AI system design and implementation. Applicable when building new AI solutions or enhancing existing ones with advanced capabilities.",
+    "examples_of_usage": [
+      "Selecting a large language model for a content generation agent based on its writing quality and API availability.",
+      "Evaluating different computer vision models for an image recognition task, considering accuracy and processing speed.",
+      "Choosing a reinforcement learning algorithm for an adaptive planning agent based on its learning efficiency and stability."
+    ],
+    "typical_inputs": [
+      "Defined agent roles and functions",
+      "Specific task requirements",
+      "Performance and cost constraints"
+    ],
+    "typical_outputs": [
+      "Selected AI models and frameworks",
+      "Model evaluation reports",
+      "Justification for model choices"
+    ]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef123",
+    "name": "Develop Integration Strategies",
+    "description": "Devise methods, architectures, and protocols for seamlessly integrating diverse AI models, agents, and components into a cohesive and functional system. This includes planning for data flow, communication, and dependency management.",
+    "category": "Design",
+    "purpose": "Create a plan for interconnecting different system components.",
+    "keywords": [
+      "integration",
+      "system architecture",
+      "interoperability",
+      "API design",
+      "data flow"
+    ],
+    "applicability_notes": "Essential for building complex, modular systems. Applicable in software engineering, AI orchestration, and IoT development.",
+    "examples_of_usage": [
+      "Designing an API gateway to manage communication between microservices.",
+      "Planning the data pipeline for ingesting, processing, and analyzing data from multiple sources.",
+      "Defining the communication protocols for agents in a distributed AI system."
+    ],
+    "typical_inputs": [
+      "List of system components (agents, models)",
+      "Inter-component dependencies",
+      "Desired system behavior"
+    ],
+    "typical_outputs": [
+      "System architecture diagram",
+      "Integration plan",
+      "API specifications"
+    ]
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-5678-90abcdef1234",
+    "name": "Design Planning and Execution Algorithms",
+    "description": "Research, define, and design the algorithms and strategies that will govern how a system plans, sequences, and executes complex tasks. This involves selecting or developing approaches for goal decomposition, resource allocation, and dynamic adaptation.",
+    "category": "Design",
+    "purpose": "Determine the logic for task planning and execution.",
+    "keywords": [
+      "planning algorithms",
+      "task execution",
+      "scheduling",
+      "workflow automation",
+      "decision making"
+    ],
+    "applicability_notes": "Critical for autonomous systems, process automation, and project management tools. Applicable in AI, operations research, and software engineering.",
+    "examples_of_usage": [
+      "Designing a Hierarchical Task Network (HTN) planner for complex project management.",
+      "Developing a reinforcement learning strategy for an autonomous robot's navigation.",
+      "Defining a real-time replanning mechanism for a dynamic logistics system."
+    ],
+    "typical_inputs": [
+      "Overall objectives",
+      "Task dependencies",
+      "Available resources",
+      "Environmental constraints"
+    ],
+    "typical_outputs": [
+      "Planning algorithm specifications",
+      "Execution flow diagrams",
+      "Decision logic"
+    ]
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-6789-0abcdef12345",
+    "name": "Establish Communication Protocols",
+    "description": "Define the methods, formats, and standards by which different agents, components, or systems will exchange information, coordinate actions, and resolve conflicts. This ensures clear and efficient interaction.",
+    "category": "Design",
+    "purpose": "Standardize how system components communicate.",
+    "keywords": [
+      "communication protocols",
+      "inter-agent communication",
+      "messaging standards",
+      "coordination",
+      "conflict resolution"
+    ],
+    "applicability_notes": "Fundamental for any distributed or multi-component system. Applicable in networking, multi-agent systems, and collaborative software.",
+    "examples_of_usage": [
+      "Defining a RESTful API for client-server communication.",
+      "Establishing message queue formats for asynchronous communication between services.",
+      "Designing negotiation protocols for autonomous agents to resolve resource conflicts."
+    ],
+    "typical_inputs": [
+      "Information exchange requirements",
+      "System architecture",
+      "Need for coordination"
+    ],
+    "typical_outputs": [
+      "Communication protocol documentation",
+      "Message schemas",
+      "Negotiation strategies"
+    ]
+  },
+  {
+    "id": "g7b8c9d0-e1f2-3456-7890-abcdef123456",
+    "name": "Investigate Meta-Learning Capabilities",
+    "description": "Explore and research techniques and methodologies that enable a system to learn how to learn, adapt its internal strategies, and improve its own performance over time without explicit reprogramming for each new scenario.",
+    "category": "Analysis",
+    "purpose": "Enable systems to improve their learning and adaptation abilities.",
+    "keywords": [
+      "meta-learning",
+      "learning to learn",
+      "self-improvement",
+      "adaptive systems",
+      "transfer learning"
+    ],
+    "applicability_notes": "Advanced capability for creating more intelligent and autonomous systems. Applicable in machine learning research, AI development, and adaptive control systems.",
+    "examples_of_usage": [
+      "Researching few-shot learning techniques to enable an AI to adapt quickly to new tasks.",
+      "Developing methods for an agent to optimize its own learning parameters based on past performance.",
+      "Investigating how a system can generalize learned strategies to novel, unseen problems."
+    ],
+    "typical_inputs": [
+      "System performance data",
+      "Learning objectives",
+      "Existing AI models"
+    ],
+    "typical_outputs": [
+      "Meta-learning strategies",
+      "Algorithms for self-adaptation",
+      "Framework for continuous improvement"
+    ]
+  },
+  {
+    "id": "h8c9d0e1-f2a3-4567-890a-bcdef1234567",
+    "name": "Develop Observability and Debugging Tools",
+    "description": "Create mechanisms and tools to monitor, analyze, and understand the internal processes, states, and behaviors of a complex system. This facilitates effective troubleshooting, performance optimization, and comprehension of system dynamics.",
+    "category": "Design",
+    "purpose": "Provide insight into system operations for monitoring and debugging.",
+    "keywords": [
+      "observability",
+      "debugging",
+      "monitoring",
+      "logging",
+      "trace analysis"
+    ],
+    "applicability_notes": "Crucial for maintaining and improving the reliability and performance of any complex software or AI system. Applicable in software engineering, DevOps, and system administration.",
+    "examples_of_usage": [
+      "Implementing a real-time dashboard to visualize system metrics and agent interactions.",
+      "Developing automated anomaly detection tools for system logs.",
+      "Creating capabilities for replaying execution traces to debug specific issues."
+    ],
+    "typical_inputs": [
+      "System architecture",
+      "Potential failure points",
+      "Performance metrics"
+    ],
+    "typical_outputs": [
+      "Monitoring dashboards",
+      "Logging frameworks",
+      "Debugging tools and procedures"
+    ]
+  },
+  {
+    "id": "i9d0e1f2-a3b4-5678-90ab-cdef12345678",
+    "name": "Explore Interaction Modalities",
+    "description": "Research and define novel ways for users or other systems to interact with an AI or complex system. This includes exploring different input methods (e.g., voice, gesture) and output formats (e.g., rich data, visualizations), as well as processing diverse data structures.",
+    "category": "Analysis",
+    "purpose": "Identify and evaluate new ways for interaction.",
+    "keywords": [
+      "interaction modalities",
+      "user interface",
+      "human-computer interaction",
+      "input/output methods",
+      "data formats"
+    ],
+    "applicability_notes": "Enhances user experience and system flexibility. Applicable in UI/UX design, AI development, and human-robot interaction.",
+    "examples_of_usage": [
+      "Investigating voice command integration for controlling an AI assistant.",
+      "Developing the capability to process and generate complex graph data structures.",
+      "Designing a graphical user interface (GUI) for monitoring and controlling an agent swarm."
+    ],
+    "typical_inputs": [
+      "Target user needs",
+      "System capabilities",
+      "Desired interaction experience"
+    ],
+    "typical_outputs": [
+      "Proposed interaction models",
+      "Specifications for new interfaces",
+      "Supported data formats"
+    ]
+  },
+  {
+    "id": "j0e1f2a3-b4c5-6789-0abc-def123456789",
+    "name": "Synthesize Research Findings and Roadmap",
+    "description": "Consolidate all gathered research findings, insights, technical specifications, and proposed strategies into a coherent body of documentation. Develop a structured roadmap outlining future research directions, development milestones, and implementation plans.",
+    "category": "Refinement",
+    "purpose": "Document research outcomes and plan future steps.",
+    "keywords": [
+      "synthesis",
+      "documentation",
+      "research roadmap",
+      "future planning",
+      "knowledge consolidation"
+    ],
+    "applicability_notes": "Final step in a research cycle, crucial for knowledge transfer and strategic planning. Applicable across all research and development projects.",
+    "examples_of_usage": [
+      "Compiling a research paper summarizing experimental results and future hypotheses.",
+      "Creating a product development roadmap based on market research and technical feasibility studies.",
+      "Documenting the architecture and deployment plan for a new software system."
+    ],
+    "typical_inputs": [
+      "All research findings",
+      "Technical specifications",
+      "Strategic goals"
+    ],
+    "typical_outputs": [
+      "Comprehensive research report",
+      "Development roadmap",
+      "Project plan"
+    ]
+  }
+]

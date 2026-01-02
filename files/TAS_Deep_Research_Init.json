@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "name": "Define Research Objectives",
+    "description": "Clearly articulate the specific goals, desired outcomes, and boundaries of the research initiative to ensure focus and alignment.",
+    "category": "Init",
+    "purpose": "Establishes a clear direction for the research, preventing scope creep and ensuring all subsequent activities are aligned with the overall aim.",
+    "keywords": ["objectives", "goals", "scope", "definition", "research plan"],
+    "applicability_notes": "Essential for any research project, from academic studies to corporate R&D, to set clear targets.",
+    "examples_of_usage": ["Defining the scope of a new scientific inquiry", "Setting goals for a market research study", "Outlining the objectives for an AI research project"],
+    "typical_inputs": ["High-level research topic", "Stakeholder requirements", "Existing literature/knowledge gaps"],
+    "typical_outputs": ["A documented set of research objectives and scope"]
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-2345-67890abcdef0",
+    "name": "Identify Knowledge Gaps",
+    "description": "Systematically identify areas where current knowledge is insufficient or lacking to achieve the defined research objectives.",
+    "category": "Analysis",
+    "purpose": "Pinpoints the critical areas that require investigation, guiding the research efforts towards novel contributions and problem-solving.",
+    "keywords": ["knowledge gap", "research areas", "literature review", "information deficit"],
+    "applicability_notes": "Crucial in any field where advancing knowledge or solving problems requires understanding what is not yet known.",
+    "examples_of_usage": ["Identifying unanswered questions in a scientific field", "Determining unmet needs in a market", "Finding limitations in current AI models"],
+    "typical_inputs": ["Defined research objectives", "Existing research findings", "Problem statement"],
+    "typical_outputs": ["A list of specific knowledge gaps or research questions"]
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-3456-7890abcdef01",
+    "name": "Survey Existing Solutions",
+    "description": "Conduct a comprehensive review of current approaches, technologies, and methodologies relevant to the research objectives.",
+    "category": "Analysis",
+    "purpose": "Provides context for the research, helps avoid reinventing the wheel, and identifies potential building blocks or areas for improvement.",
+    "keywords": ["literature review", "state-of-the-art", "competitor analysis", "solution survey"],
+    "applicability_notes": "Applicable when seeking to understand the current landscape before embarking on new research or development.",
+    "examples_of_usage": ["Reviewing existing algorithms for a machine learning task", "Analyzing competitor products in a market", "Assessing current best practices in a field"],
+    "typical_inputs": ["Defined research objectives", "Identified knowledge gaps", "Keywords for search"],
+    "typical_outputs": ["A summary of existing solutions, their strengths, and weaknesses"]
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-4567-890abcdef012",
+    "name": "Formulate Research Hypotheses",
+    "description": "Develop testable statements or propositions that propose a potential explanation for observed phenomena or a solution to a research problem.",
+    "category": "Planning",
+    "purpose": "Provides specific, falsifiable predictions that guide the experimental design and data collection phases of the research.",
+    "keywords": ["hypothesis", "proposition", "prediction", "testable statement"],
+    "applicability_notes": "Essential for empirical research, allowing for structured investigation and validation of ideas.",
+    "examples_of_usage": ["Proposing a hypothesis for a drug trial", "Formulating a hypothesis about user behavior", "Stating a prediction for a physics experiment"],
+    "typical_inputs": ["Defined research objectives", "Identified knowledge gaps", "Survey of existing solutions"],
+    "typical_outputs": ["A set of clear, testable research hypotheses"]
+  }
+]
